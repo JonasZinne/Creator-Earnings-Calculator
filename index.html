@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creator Earnings Rechner 💸</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <meta name="description"
+        content="Berechne kostenlos, wie viel du auf TikTok, Instagram oder YouTube verdienen könntest.">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Creator Earnings Rechner</h1>
+            <p>Finde heraus, was dein Social Media Account wirklich wert ist.</p>
+        </header>
+
+        <main class="glass-panel">
+            <div class="input-group centered-group">
+                <label>Wähle deine Plattform</label>
+                <div class="platform-selector">
+                    <input type="radio" id="tiktok" name="platform" value="tiktok" checked>
+                    <label for="tiktok">🎵 TikTok</label>
+
+                    <input type="radio" id="instagram" name="platform" value="instagram">
+                    <label for="instagram">📸 Instagram</label>
+
+                    <input type="radio" id="youtube" name="platform" value="youtube">
+                    <label for="youtube">▶️ YouTube</label>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="views">Durchschnittliche Views pro Video: <span id="views-val"
+                        class="highlight">10.000</span></label>
+                <input type="range" id="views" min="1000" max="5000000" step="1000" value="10000">
+            </div>
+
+            <div class="input-group">
+                <label for="videos">Videos pro Monat: <span id="videos-val" class="highlight">4</span></label>
+                <input type="range" id="videos" min="1" max="60" step="1" value="4">
+            </div>
+
+            <div class="result-box">
+                <h3>Deine geschätzten Einnahmen</h3>
+                <div class="earnings" id="total-earnings">0 €</div>
+                <p class="disclaimer">Monatlich, basierend auf aktuellen RPMs (Sponsoring & Ad-Share)</p>
+            </div>
+        </main>
+
+        <section class="monetization">
+            <a href="https://buymeacoffee.com/jz.codex" class="btn-coffee" target="_blank">
+                ☕ Unterstütze dieses Tool (Spende)
+            </a>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
